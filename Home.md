@@ -19,7 +19,6 @@ The getCompanyAssociatedIPs API call is used to return back any IPs which are as
 This function requires 1 parameter ($domain) to be passed to it which is the company’s domain you are looking up.
 
 
-
 ### getDomainTags($domain)
 
 The getDomainTags API call is used to return back any associated tags a domain has.
@@ -31,19 +30,19 @@ This function requires 1 parameter ($domain) to be passed to it which is the dom
 The getSSLCertificatePages API call returns back current and historical SSL certificate information for the domain being looked up.
 
 This function requires 4 parameters to be passed to it,
-$domain -- The domain you are looking up
-$include_subdomains -- If you wish to look up historical subdomain SSL information
-$status -- This can be 3 options, “valid”, “all” or “expired” depending on the certificate status being looked up.
-$page_number -- Number of pages of results to return back, domains may have multiple pages of historical information.
+1. $domain -- The domain you are looking up
+2. $include_subdomains -- If you wish to look up historical subdomain SSL information
+3. $status -- This can be 3 options, “valid”, “all” or “expired” depending on the certificate status being looked up.
+4. $page_number -- Number of pages of results to return back, domains may have multiple pages of historical information.
 
 ### getSSLCertificatesStream($domain, $include_subdomains, $status)
 
 The getSSLCertificatesStream API call is similar to the getSSLCertificatePages API call but streams back all the information available and not in pages.
 
 This function requires 4 parameters to be passed to it,
-$domain -- The domain you are looking up
-$include_subdomains -- If you wish to look up historical subdomain SSL information
-$status -- This can be 3 options, “valid”, “all” or “expired” depending on the certificate status being looked up.
+1. $domain -- The domain you are looking up
+2. $include_subdomains -- If you wish to look up historical subdomain SSL information
+3. $status -- This can be 3 options, “valid”, “all” or “expired” depending on the certificate status being looked up.
 
 
 ### getIPNeighbors($ip_address)
@@ -52,12 +51,10 @@ The getIPNeighbors API call is used to return back neighbors in an IP range of t
 This function requires 1 parameter ($ip_address) to be passed to it which is the IP Address you are looking up neighbors for.
 
 
-
 ### getIPWHOIS($ip_address)
 The getIPWhois API call is used to return back information about an IP Address, such as which ISP the IP address belongs to.
 
 This function requires 1 parameter ($ip_address) to be passed to it which is the IP Address you are looking up the WHOIS for.
-
 
 
 ### getIPUseragents($ip_address)
@@ -72,6 +69,6 @@ This function requires 1 parameter ($ip_address) to be passed to it which is the
 The getFirehoseCertificateTransparency API call is used to stream Certificate Transparency entries.
 
 This function requires 2 parameters to be passed to it,
-$start_time -- The start time to look up in unixtimestamp format
-$end_time -- The end time to lookup in unixtimestamp format
+1. $start_time -- The start time to look up in unixtimestamp format
+2. $end_time -- The end time to lookup in unixtimestamp format
 
