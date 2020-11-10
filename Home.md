@@ -16,14 +16,18 @@ This function requires no parameters to be passed to it.
 
 The getCompanyAssociatedIPs API call is used to return back any IPs which are associated with a company via it’s domain.
 
-This function requires 1 parameter ($domain) to be passed to it which is the company’s domain you are looking up.
+This function requires 1 parameter to be passed to it,
 
+1. `$domain` - which is the company’s domain you are looking up.
 
 ### getDomainTags($domain)
 
 The getDomainTags API call is used to return back any associated tags a domain has.
 
-This function requires 1 parameter ($domain) to be passed to it which is the domain you are looking up the tags for.
+This function requires 1 parameter to be passed to it,
+
+1. `$domain` - which is the domain you are looking up the tags for.
+
 
 ### getSSLCertificatesPages($domain, $include_subdomains, $status, $page_number)
 
